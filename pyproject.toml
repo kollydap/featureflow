@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-featureflow"
+version = "0.1.0"
+description = "Realtime distributed feature flag engine for Django"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [
+    { name = "Oladapo Kolawole", email = "dapkolly@gmail.com" },
+]
+keywords = ["django", "feature flags", "feature toggles", "redis", "realtime"]
+classifiers = [
+    "Framework :: Django",
+    "Framework :: Django :: 5.2",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+    "Intended Audience :: Developers",
+]
+dependencies = [
+    "Django>=5.2",
+    "djangorestframework>=3.15",
+    "redis>=5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-django>=4.8",       
+    "psycopg2-binary>=2.9",
+]
+
+[project.urls]
+Homepage = "https://github.com/kollydap/featureflow"
+
+[tool.setuptools.packages.find]
+include = ["featureflow*"]
+
+[tool.setuptools.package-data]
+featureflow = ["migrations/*.py"]

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(psql -U postgres -c \"SELECT 1\")",
+      "Bash(ls /Users/MAC/Desktop/)",
+      "Read(//Users/MAC/Desktop/**)",
+      "Bash(ls -la /Users/MAC/Desktop/featureflow/ && echo \"---\" && ls -la ~/ | grep -E \"\\\\.pypirc|\\\\.env\")",
+      "Read(//Users/MAC/**)"
+    ],
+    "additionalDirectories": [
+      "/Users/MAC/Desktop/anote/anote_core"
+    ]
+  }
+}
